@@ -1,6 +1,6 @@
 # Filewatcher
 
-Watches files and restarts/reruns its startup commands if relevant events are detected. Aim is to learn to properly handle system calls properly.
+Watches files and restarts/reruns its startup commands if relevant events are detected. Aim is to learn to properly handle system calls.
 
 
 
